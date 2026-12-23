@@ -60,9 +60,10 @@ jobs:
     test_on_node:
         name: Test
         strategy:
+            fail-fast: false
             matrix:
                 os: [ubuntu-latest]
-                node: [26.x, 24.x, 22.x, 20.x, "20.19.0"]
+                node: [26.x, 24.x, 22.x]
                 NODE_OPTIONS: [""]
                 include:
                     - os: windows-latest
